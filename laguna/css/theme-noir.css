@@ -1,0 +1,8 @@
+/* THEME 1: NOIR (default) — графит + кислотный акцент */
+:root{
+  --bg:#0c0d10; --bg-2:#121418; --bg-3:#181b21;
+  --ink:#edeff2; --muted:#878d98; --line:rgba(255,255,255,.08);
+  --acid:#d6f74f; --violet:#8b7bff; --cyan:#6ee7f0;
+  --stroke:rgba(255,255,255,.55); --stroke-faint:rgba(255,255,255,.14);
+  --dot:rgba(255,255,255,.14); --acid-ink:#10120a;
+}

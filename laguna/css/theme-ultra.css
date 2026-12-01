@@ -1,0 +1,10 @@
+/* THEME 3: ULTRAVIOLET — глубокий фиолетовый мрак */
+:root{
+  --bg:#0a0812; --bg-2:#110d1d; --bg-3:#181226;
+  --ink:#f0ecff; --muted:#8f88ab; --line:rgba(240,236,255,.09);
+  --acid:#9d7bff; --violet:#c86bff; --cyan:#67e8f9;
+  --stroke:rgba(240,236,255,.55); --stroke-faint:rgba(240,236,255,.13);
+  --dot:rgba(240,236,255,.13); --acid-ink:#0e0a1a;
+}
+body::after{opacity:.07}
+.chrome{background:linear-gradient(110deg,#f0ecff 0%,var(--cyan) 30%,var(--acid) 55%,var(--violet) 80%,#f0ecff 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}

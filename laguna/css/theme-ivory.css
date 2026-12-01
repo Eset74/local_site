@@ -1,0 +1,13 @@
+/* THEME 2: IVORY EDITORIAL — светлая бумага + оранжевый акцент */
+:root{
+  --bg:#f1efe8; --bg-2:#e9e6dc; --bg-3:#dfdbd0;
+  --ink:#14151a; --muted:#6d6a61; --line:rgba(20,21,26,.12);
+  --acid:#ff4d00; --violet:#7b5bff; --cyan:#0e8f9c;
+  --stroke:rgba(20,21,26,.6); --stroke-faint:rgba(20,21,26,.12);
+  --dot:rgba(20,21,26,.14); --acid-ink:#fff8f2;
+}
+body::after{opacity:.05}
+.chrome{background:linear-gradient(110deg,#14151a 0%,var(--acid) 35%,var(--violet) 65%,#14151a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.step::after{color:var(--stroke-faint)}
+.step:hover::after{color:color-mix(in srgb,var(--acid) 14%,transparent)}
+.case-visual .veil{mix-blend-mode:soft-light}

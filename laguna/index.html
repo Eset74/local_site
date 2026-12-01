@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAGUNA — студия сайтов, которые продают</title>
+<meta name="description" content="Laguna — дизайн-студия нового поколения. Сайты на заказ: кинетическая типографика, WebGL-анимации, 3 темы оформления.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/theme-noir.css" data-theme="noir">
+<link rel="stylesheet" href="css/theme-ivory.css" data-theme="ivory" disabled>
+<link rel="stylesheet" href="css/theme-ultra.css" data-theme="ultra" disabled>
+</head>
+<body>
+<div id="progress"></div>
+<div id="preloader"><div class="tag">Laguna Studio / Est. 2026</div>
+<div><div class="word">LAGU<i>NA</i></div><div class="counter" id="counter">0%</div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/app.js" defer></script>
+<nav>
+  <a class="logo" href="index.html" data-scramble>LAGUNA<em>.</em></a>
+  <div class="nav-links">
+    <a href="about.html" data-scramble>Студия</a>
+    <a href="services.html" data-scramble>Услуги</a>
+    <a href="index.html#cases" data-scramble>Кейсы</a>
+    <a href="index.html#contact" data-scramble>Контакты</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeBtn" title="Сменить тему"><i></i></button>
+    <a class="nav-cta" href="index.html#contact">Обсудить проект</a>
+    <button class="burger" aria-label="Меню"><b></b><b></b></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="about.html">Студия</a>
+  <a href="services.html">Услуги</a>
+  <a href="index.html#cases">Кейсы</a>
+  <a href="index.html#contact">Контакты</a>
+</div>
+
+<header class="hero" id="top">
+  <canvas id="webgl"></canvas>
+  <div class="hero-grid"></div>
+  <div class="hero-vertical">LAGUNA</div>
+  <span class="coord" style="top:7rem;right:4vw">55.75° N / 37.61° E</span>
+  <div class="hero-meta">
+    <span>Дизайн-студия нового поколения</span>
+    <span>Сайты на заказ / remote</span>
+    <span>Слоты на Q1 — открыты</span>
+  </div>
+  <h1 id="heroTitle">
+    <span class="line"><span>Создаём сайты,</span></span>
+    <span class="line"><span class="outline">которые</span></span>
+    <span class="line"><span class="chrome">продают.</span></span>
+  </h1>
+  <div class="hero-bottom">
+    <p class="hero-desc">Студия <strong>Laguna</strong> проектирует цифровые опыты уровня мировых наград: кинетическая типографика, живая сетка, физика движения — и измеримый рост заявок для вашего бизнеса.</p>
+    <a class="hero-cta" href="#cases"><span>Смотреть работы</span>
+      <span class="circle"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="#edeff2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    <div class="hero-scroll">листайте</div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mtrack">
+  <span>Кинетическая типографика</span><span>Aurora-градиенты</span><span>WebGL-анимации</span>
+  <span>Живая сетка</span><span>Editorial-композиции</span><span>Микровзаимодействия</span><span>Anti-grid</span>
+</div></div>
+
+<section id="about">
+  <span class="coord" style="top:3rem;left:4vw">/01 — студия</span>
+  <div class="about-grid">
+    <h2 class="reveal">Дизайн — это <em>инструмент продаж</em>, а не картинка</h2>
+    <div class="about-text">
+      <p class="reveal">Laguna — компактная студия с фокусом на премиальные сайты. Мы соединяем авангардную эстетику и строгую бизнес-логику: каждый пиксель работает на конверсию.</p>
+      <p class="reveal">Наш стек трендов — то, что дизайн-сообщество называет следующей волной: <strong>переменные шрифты, реагирующие на скролл</strong>, aurora-градиенты, кинетическая типографика и физика движения.</p>
+      <p class="reveal">Три темы оформления этого сайта — noir, ivory и ultra — переключаются кнопкой в меню. Попробуйте.</p>
+      <div class="stats reveal">
+        <div class="stat"><b>7<i>+</i></b><small>лет в вебе</small></div>
+        <div class="stat"><b>60<i>+</i></b><small>проектов запущено</small></div>
+        <div class="stat"><b>×2,4</b><small>средний рост конверсии</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <span class="coord" style="top:3rem;left:4vw">/02 — кейсы</span>
+  <div class="cases-head">
+    <h2 class="reveal">Избранные <span style="color:transparent;-webkit-text-stroke:1.2px var(--stroke)">кейсы</span></h2>
+    <p class="reveal">Проекты, которые показывают подход: смелая композиция и измеримый результат.</p>
+  </div>
+  <article class="case reveal">
+    <a class="case-visual" href="case-atrium.html"><img src="assets/case-atrium.jpg" alt="Atrium Studio — корпоративный сайт"><div class="veil"></div></a>
+    <div class="case-info">
+      <span class="cat">Архитектурное бюро / Корпоративный сайт</span>
+      <h3 data-scramble>Atrium Studio</h3>
+      <p>Полноэкранные проекты и плавные переходы. Заявок на проектирование стало в 2,3 раза больше за квартал.</p>
+      <div class="case-tags"><span>Дизайн</span><span>Разработка</span><span>Анимации</span></div>
+      <a class="case-link" href="case-atrium.html">Смотреть кейс
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="#d6f74f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </article>
+  <article class="case reveal">
+    <a class="case-visual" href="case-saint.html"><img src="assets/case-saint.jpg" alt="Saint Beauty — интернет-магазин"><div class="veil"></div></a>
+    <div class="case-info">
+      <span class="cat">Косметика / Интернет-магазин</span>
+      <h3 data-scramble>Saint Beauty</h3>
+      <p>Editorial-сетка, крупная типографика, быстрый чекаут. Конверсия в покупку выросла на 64%.</p>
+      <div class="case-tags"><span>E-commerce</span><span>Брендинг</span><span>Разработка</span></div>
+      <a class="case-link" href="case-saint.html">Смотреть кейс
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="#d6f74f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </article>
+  <article class="case reveal">
+    <a class="case-visual" href="case-nord.html"><img src="assets/case-nord.jpg" alt="Nord Analytics — лендинг"><div class="veil"></div></a>
+    <div class="case-info">
+      <span class="cat">SaaS-платформа / Лендинг</span>
+      <h3 data-scramble>Nord Analytics</h3>
+      <p>Асимметричная сетка, живые графики, тёмная тема. CAC снизился на 38% после запуска.</p>
+      <div class="case-tags"><span>Лендинг</span><span>UX</span><span>Разработка</span></div>
+      <a class="case-link" href="case-nord.html">Смотреть кейс
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="#d6f74f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </article>
+</section>
+
+<section class="process" id="process" style="background:var(--bg-2)">
+  <span class="coord" style="top:3rem;right:4vw">/03 — процесс</span>
+  <div style="margin-bottom:5rem"><span class="label reveal">Как мы работаем</span>
+    <h2 class="reveal" style="font-family:var(--font-display);font-weight:700;font-size:clamp(2.2rem,5.5vw,5rem);letter-spacing:-.02em;line-height:1;margin-top:1.4rem">Процесс — <span style="color:var(--acid)">4 шага</span></h2></div>
+  <div class="steps">
+    <div class="step reveal" data-n="01"><span class="num">01</span><h3>Погружение</h3><p>Изучаем нишу, конкурентов и аудиторию. Формируем цели сайта и критерии успеха.</p></div>
+    <div class="step reveal" data-n="02"><span class="num">02</span><h3>Концепция</h3><p>Структура, прототипы, мудборды. Утверждаете визуальное направление до старта дизайна.</p></div>
+    <div class="step reveal" data-n="03"><span class="num">03</span><h3>Дизайн и разработка</h3><p>Макеты с анимациями, вёрстка, CMS. Показываем прогресс каждую неделю.</p></div>
+    <div class="step reveal" data-n="04"><span class="num">04</span><h3>Запуск и рост</h3><p>Тесты на всех устройствах, релиз, аналитика и поддержка после запуска.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <span class="coord" style="top:3rem;left:4vw">/04 — контакты</span>
+  <div class="contact-grid">
+    <div class="form-side">
+      <h2 class="reveal">Давайте<br><span class="outline">обсудим</span><br>проект</h2>
+      <p class="reveal">Расскажите о задаче — в течение 24 часов ответим с оценкой сроков и стоимости. Консультация бесплатна.</p>
+      <div class="cta-contacts reveal">
+        <a href="mailto:hello@laguna.studio">hello@laguna.studio</a>
+        <a href="tel:+79000000000">+7 900 000-00-00</a>
+        <a href="#">Telegram: @laguna_studio</a>
+      </div>
+    </div>
+    <form id="requestForm" class="reveal" novalidate>
+      <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" type="text" placeholder="Как к вам обращаться"><span class="err">Укажите имя (минимум 2 символа)</span></div>
+      <div class="field"><label for="f-phone">Телефон или Telegram</label><input id="f-phone" type="text" placeholder="+7 900 000-00-00"><span class="err">Укажите корректный номер</span></div>
+      <div class="field"><label for="f-budget">Бюджет</label>
+        <select id="f-budget"><option>до 100 000 ₽</option><option selected>100–300 000 ₽</option><option>300–600 000 ₽</option><option>600 000 ₽ +</option></select></div>
+      <div class="field"><label for="f-msg">О проекте</label><textarea id="f-msg" placeholder="Что за сайт, сроки, пожелания…"></textarea><span class="err">Расскажите чуть подробнее (от 10 символов)</span></div>
+      <button class="btn magnetic" type="submit">Отправить заявку
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="#10120a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <p class="form-note" id="formNote">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+    </form>
+  </div>
+</section>
+<footer>
+  <span>© 2026 Laguna Studio</span>
+  <div class="socials"><a href="#" data-scramble>Behance</a><a href="#" data-scramble>Dribbble</a><a href="#" data-scramble>Telegram</a></div>
+  <span>Design that moves</span>
+</footer>
+<div class="cursor-dot" id="cdot"></div>
+<div class="cursor-ring" id="cring"><span>смотреть</span></div>
+
+</body>
+</html>

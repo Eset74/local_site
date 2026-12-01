@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>О студии — Laguna</title>
+<meta name="description" content="Laguna — компактная дизайн-студия. Премиальные сайты, авангардная эстетика, личная вовлечённость в каждый проект.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/theme-noir.css" data-theme="noir">
+<link rel="stylesheet" href="css/theme-ivory.css" data-theme="ivory" disabled>
+<link rel="stylesheet" href="css/theme-ultra.css" data-theme="ultra" disabled>
+</head>
+<body>
+<div id="progress"></div>
+<div id="preloader"><div class="tag">Laguna Studio / Est. 2026</div>
+<div><div class="word">LAGU<i>NA</i></div><div class="counter" id="counter">0%</div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/app.js" defer></script>
+<nav>
+  <a class="logo" href="index.html" data-scramble>LAGUNA<em>.</em></a>
+  <div class="nav-links">
+    <a href="about.html" data-scramble>Студия</a>
+    <a href="services.html" data-scramble>Услуги</a>
+    <a href="index.html#cases" data-scramble>Кейсы</a>
+    <a href="index.html#contact" data-scramble>Контакты</a>
+  </div>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeBtn" title="Сменить тему"><i></i></button>
+    <a class="nav-cta" href="index.html#contact">Обсудить проект</a>
+    <button class="burger" aria-label="Меню"><b></b><b></b></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="about.html">Студия</a>
+  <a href="services.html">Услуги</a>
+  <a href="index.html#cases">Кейсы</a>
+  <a href="index.html#contact">Контакты</a>
+</div>
+
+<section class="page-head">
+  <span class="label reveal">Студия</span>
+  <h1 class="reveal" style="margin-top:1.4rem">Маленькая студия.<br><span class="chrome">Большие</span> амбиции.</h1>
+  <p class="reveal">Laguna — команда дизайнеров и разработчиков, которые верят: сайт должен не нравиться коллегам по цеху, а продавать ваши услуги.</p>
+</section>
+<section style="padding-top:2rem">
+  <div class="about-grid">
+    <h2 class="reveal">Почему <em>мы</em></h2>
+    <div class="about-text">
+      <p class="reveal"><strong>Фокус на результате.</strong> Каждое решение — от сетки до микроанимации — обосновано бизнес-целью. Красивое — это следствие, а не цель.</p>
+      <p class="reveal"><strong>Свежий визуальный язык.</strong> Мы внедряем приёмы, которые дизайн-сообщество только начинает осваивать: кинетическую типографику, шейдерные фоны, скоростные искажения — раньше, чем они станут шаблоном.</p>
+      <p class="reveal"><strong>Личная вовлечённость.</strong> Над проектом работает команда до 4 человек. Никаких менеджеров-передаточных звеньев — вы общаетесь напрямую с теми, кто делает.</p>
+      <div class="stats reveal">
+        <div class="stat"><b>7<i>+</i></b><small>лет в вебе</small></div>
+        <div class="stat"><b>60<i>+</i></b><small>проектов</small></div>
+        <div class="stat"><b>94<i>%</i></b><small>клиентов возвращаются</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="background:var(--bg-2)">
+  <div style="margin-bottom:4rem"><span class="label reveal">Подход</span>
+    <h2 class="reveal" style="font-family:var(--font-display);font-weight:700;font-size:clamp(2rem,5vw,4rem);margin-top:1.2rem">Принципы студии</h2></div>
+  <div class="steps">
+    <div class="step reveal" data-n="A"><span class="num">A</span><h3>Скорость</h3><p>Сайт должен грузиться мгновенно. Мы жёстко контролируем производительность на каждом этапе.</p></div>
+    <div class="step reveal" data-n="B"><span class="num">B</span><h3>Смелость</h3><p>Безопасные решения не запоминаются. Мы предлагаем то, чего у конкурентов ещё нет.</p></div>
+    <div class="step reveal" data-n="C"><span class="num">C</span><h3>Честность</h3><p>Фиксированные сметы, реальные сроки, недельные демо. Никаких «почти готово».</p></div>
+    <div class="step reveal" data-n="D"><span class="num">D</span><h3>Забота</h3><p>После запуска не исчезаем: поддержка, аналитика и развитие проекта.</p></div>
+  </div>
+</section>
+<section class="cta-strip">
+  <h2 class="reveal">Познакомимся <span class="outline">ближе?</span></h2>
+  <p class="reveal">Расскажите о задаче на созвоне — покажем референсы и план работ.</p>
+  <a class="btn magnetic reveal" href="index.html#contact">Записаться на созвон</a>
+</section>
+<footer>
+  <span>© 2026 Laguna Studio</span>
+  <div class="socials"><a href="#" data-scramble>Behance</a><a href="#" data-scramble>Dribbble</a><a href="#" data-scramble>Telegram</a></div>
+  <span>Design that moves</span>
+</footer>
+<div class="cursor-dot" id="cdot"></div>
+<div class="cursor-ring" id="cring"><span>смотреть</span></div>
+
+</body>
+</html>
